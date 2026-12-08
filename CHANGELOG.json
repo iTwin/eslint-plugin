@@ -2,6 +2,21 @@
   "name": "@itwin/eslint-plugin",
   "entries": [
     {
+      "date": "Tue, 08 Dec 2026 20:16:11 GMT",
+      "version": "6.1.2",
+      "tag": "@itwin/eslint-plugin_v6.1.2",
+      "comments": {
+        "patch": [
+          {
+            "author": "33036725+wgoehrig@users.noreply.github.com",
+            "package": "@itwin/eslint-plugin",
+            "commit": "0c628be3c7d9368a8c2ea50c842ff093b74222e5",
+            "comment": "Version-only release to configure npm trusted publishing"
+          }
+        ]
+      }
+    },
+    {
       "date": "Mon, 05 Oct 2026 15:26:57 GMT",
       "version": "6.1.1",
       "tag": "@itwin/eslint-plugin_v6.1.1",

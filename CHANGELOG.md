@@ -1,8 +1,16 @@
 # Change Log - @itwin/eslint-plugin
 
-<!-- This log was last generated on Mon, 05 Oct 2026 15:26:57 GMT and should not be manually modified. -->
+<!-- This log was last generated on Tue, 08 Dec 2026 20:16:11 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 6.1.2
+
+Tue, 08 Dec 2026 20:16:11 GMT
+
+### Patches
+
+- Version-only release to configure npm trusted publishing (33036725+wgoehrig@users.noreply.github.com)
 
 ## 6.1.1
 
