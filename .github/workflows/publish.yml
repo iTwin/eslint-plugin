@@ -2,6 +2,10 @@ name: Publish itwin/eslint-plugin to NPM
 
 on: workflow_dispatch
 
+permissions:
+  contents: read
+  id-token: write
+
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -11,10 +15,10 @@ jobs:
         with:
           token: ${{ secrets.IMJS_ADMIN_GH_TOKEN }}
 
-      - name: Use Node.js 20
+      - name: Use Node.js 24
         uses: actions/setup-node@v3
         with:
-          node-version: 20
+          node-version: 24
           registry-url: https://registry.npmjs.org/
 
       - name: Configure git
@@ -34,7 +38,5 @@ jobs:
       - name: Publish packages
         run: |
           pnpm publish-packages -y --branch ${{ github.ref_name }} --message "Version bump [skip actions]"
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPMJS_PUBLISH_ITWIN }}
 
 
