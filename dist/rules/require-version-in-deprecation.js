@@ -147,8 +147,8 @@ module.exports = {
             addDate = true;
 
             // check for parents with @preview tag only if needed to add the date
-            const ancestors = sourceCode.getAncestors(mainNode);
-            isPreview = ancestors.some((ancestor) => hasPreviewComment(ancestor));
+            const nodeAndAncestors = [mainNode, ...sourceCode.getAncestors(mainNode)];
+            isPreview = nodeAndAncestors.some((n) => hasPreviewComment(n));
           }
 
           const now = DateTime.now();

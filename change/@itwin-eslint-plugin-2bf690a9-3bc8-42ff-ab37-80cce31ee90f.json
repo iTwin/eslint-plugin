@@ -1,0 +1,7 @@
+{
+  "type": "patch",
+  "comment": "Fix @preview detection in require-version-in-deprecation with @typescript-eslint 8.72+",
+  "packageName": "@itwin/eslint-plugin",
+  "email": "anmolshres98@users.noreply.github.com",
+  "dependentChangeType": "patch"
+}
