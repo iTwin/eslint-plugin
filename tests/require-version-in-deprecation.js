@@ -583,6 +583,42 @@ ruleTester.run(
          */
         type testType = () => {};`,
       },
+      {
+        // @preview on the node itself must be detected even when it is not the first statement
+        code: `
+        const z = 1;
+        /**
+         * @deprecated in 10.0. Use [[B]]
+         * @preview
+         */
+        type testType = () => {};`,
+        errors: messageIds([rule.messageIds.noDate]),
+        output: `
+        const z = 1;
+        /**
+         * @deprecated in 10.0 - will not be removed until after ${previewTargetDate}. Use [[B]]
+         * @preview
+         */
+        type testType = () => {};`,
+      },
+      {
+        // @preview in a file header does not mark the whole file as preview
+        code: `
+        /** @preview */
+        import { X } from "x";
+        class A {
+          // @deprecated in 10.0. Use [[B]]
+          public B: int;
+        }`,
+        errors: messageIds([rule.messageIds.noDate]),
+        output: `
+        /** @preview */
+        import { X } from "x";
+        class A {
+          // @deprecated in 10.0 - will not be removed until after ${targetDate}. Use [[B]]
+          public B: int;
+        }`,
+      },
     ].map((testCase) => ({ ...testCase, options: [{ addVersion: "10.0" }] })),
   }),
 );

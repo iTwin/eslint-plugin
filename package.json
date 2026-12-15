@@ -35,8 +35,8 @@
     "url": "http://www.bentley.com"
   },
   "dependencies": {
-    "@typescript-eslint/eslint-plugin": "^8.64.0",
-    "@typescript-eslint/parser": "^8.64.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint-formatter-visualstudio": "^8.40.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jam3": "^0.2.3",
@@ -58,22 +58,11 @@
     "beachball": "^2.65.5",
     "eslint": "^9.39.5",
     "husky": "^9.1.7",
-    "mocha": "^11.7.6",
+    "mocha": "^12.0.3",
     "typescript": "~6.0.3"
   },
   "engines": {
     "node": "^20.11.0 || ^22.0.0 || ^24.0.0"
   },
-  "packageManager": "pnpm@10.10.0+sha512.d615db246fe70f25dcfea6d8d73dee782ce23e2245e3c4f6f888249fb568149318637dca73c2c5c8ef2a4ca0d5657fb9567188bfab47f566d1ee6ce987815c39",
-  "pnpm": {
-    "auditConfig": {
-      "ignoreGhsas": [
-        "GHSA-vfj7-8cjw-p6xm",
-        "GHSA-g3hv-75wg-m249",
-        "GHSA-c859-jr93-m5j4",
-        "GHSA-3g3m-2fjr-6pw4",
-        "GHSA-c6wh-w8c3-cv3g"
-      ]
-    }
-  }
+  "packageManager": "pnpm@10.10.0+sha512.d615db246fe70f25dcfea6d8d73dee782ce23e2245e3c4f6f888249fb568149318637dca73c2c5c8ef2a4ca0d5657fb9567188bfab47f566d1ee6ce987815c39"
 }
